@@ -12,9 +12,15 @@ application:
     - location: /v1/
       backend: http://magpie:3425
       disable_trim_location: true
+      
+    - location: /api/
+      backend: http://magpie:3425
+      disable_trim_location: true
+      
     - location: /v1beta/
       backend: http://magpie:3425
       disable_trim_location: true
+      
     - location: /
       backend: http://magpie:3430
   # / 与 /v1* 都关闭微服账号密码鉴权：控制台用自己的 Web Key，网关用共享 Key，
