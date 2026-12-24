@@ -12,9 +12,6 @@ application:
     - location: /v1/
       backend: http://magpie:3425
       disable_trim_location: true
-    - location: /api/
-      backend: http://magpie:3425
-      disable_trim_location: true
     - location: /v1beta/
       backend: http://magpie:3425
       disable_trim_location: true
